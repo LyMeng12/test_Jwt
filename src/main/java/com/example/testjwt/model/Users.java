@@ -16,4 +16,5 @@ public class Users {
     @Column(unique = true)
     private String username;
     private String password;
+    private Boolean isActive;
 }
